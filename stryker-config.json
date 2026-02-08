@@ -1,0 +1,15 @@
+{
+  "$schema": "https://raw.githubusercontent.com/stryker-mutator/stryker-net/master/src/Stryker.Core/Stryker.Core/stryker-config.schema.json",
+  "stryker-config": {
+    "project-info": {
+      "name": "StrykerX64Repro",
+      "module": "StrykerX64Repro"
+    },
+    "solution": "StrykerX64Repro.sln",
+    "project": "src/StrykerX64Repro/StrykerX64Repro.csproj",
+    "test-projects": [
+      "tests/StrykerX64Repro.Tests/StrykerX64Repro.Tests.csproj"
+    ],
+    "verbosity": "debug"
+  }
+}

@@ -1,0 +1,25 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StrykerX64Repro", "src\StrykerX64Repro\StrykerX64Repro.csproj", "{C7743A52-3F9C-40B6-97B9-9B9385ADC67E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StrykerX64Repro.Tests", "tests\StrykerX64Repro.Tests\StrykerX64Repro.Tests.csproj", "{D72C62EB-3EAE-4031-A5CE-6B7C6EF87344}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C7743A52-3F9C-40B6-97B9-9B9385ADC67E}.Debug|x64.ActiveCfg = Debug|x64
+		{C7743A52-3F9C-40B6-97B9-9B9385ADC67E}.Debug|x64.Build.0 = Debug|x64
+		{C7743A52-3F9C-40B6-97B9-9B9385ADC67E}.Release|x64.ActiveCfg = Release|x64
+		{C7743A52-3F9C-40B6-97B9-9B9385ADC67E}.Release|x64.Build.0 = Release|x64
+		{D72C62EB-3EAE-4031-A5CE-6B7C6EF87344}.Debug|x64.ActiveCfg = Debug|x64
+		{D72C62EB-3EAE-4031-A5CE-6B7C6EF87344}.Debug|x64.Build.0 = Debug|x64
+		{D72C62EB-3EAE-4031-A5CE-6B7C6EF87344}.Release|x64.ActiveCfg = Release|x64
+		{D72C62EB-3EAE-4031-A5CE-6B7C6EF87344}.Release|x64.Build.0 = Release|x64
+	EndGlobalSection
+EndGlobal

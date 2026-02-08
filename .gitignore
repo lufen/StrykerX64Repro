@@ -1,0 +1,16 @@
+## Build output
+bin/
+**/bin/
+**/obj/
+
+## Stryker output
+StrykerOutput/
+
+## IDE
+.vs/
+*.user
+*.suo
+
+## Tools
+tools/DiagnoseBuild/bin/
+tools/DiagnoseBuild/obj/
